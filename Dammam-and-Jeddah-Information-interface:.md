@@ -7,7 +7,8 @@ Or choosing Jeddah, this interface will appear consisting of six components. The
 
 ![](https://github.com/shahad1987/My-Trip-/blob/main/wiki_images/jeddah.png)
 
-It will appear JOption interface if you do not fill in all the information
+It will appear JOption interface if you do not fill in all the information for both Dammam and Jeddah destinations.
 ![](https://github.com/shahad1987/My-Trip-/blob/main/wiki_images/verifictionD.png)
 
-![](https://github.com/shahad1987/My-Trip-/blob/main/wiki_images/verifictionJ.png)
+The JOption interface will appear to confirm the continuity of the order for both Dammam and Jeddah destinations.
+![](https://github.com/shahad1987/My-Trip-/blob/main/wiki_images/VerJ.png)
