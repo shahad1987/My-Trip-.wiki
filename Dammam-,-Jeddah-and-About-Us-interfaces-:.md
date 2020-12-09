@@ -9,3 +9,6 @@ After completing the required entry, an interface will be displayed to enter the
 
 ![](https://github.com/shahad1987/My-Trip-/blob/main/wiki_images/about.png)
 In this interface, information about the system and its purpose will also contain information to contact the support.
+
+![](https://github.com/shahad1987/My-Trip-/blob/main/wiki_images/places.png)
+This interface will display images of the places in our system.
