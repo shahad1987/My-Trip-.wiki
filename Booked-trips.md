@@ -5,15 +5,18 @@ In this interface, the trips that you have booked will appear for you, and by cl
 
 Show Trip details by clicking on it:
 ![](https://github.com/shahad1987/My-Trip-/blob/main/imageBT/BT2.png)
+
 UPDATE:
 
 ![](https://github.com/shahad1987/My-Trip-/blob/main/imageBT/UP1.png)
 ![](https://github.com/shahad1987/My-Trip-/blob/main/imageBT/UP2.png)
 ![](https://github.com/shahad1987/My-Trip-/blob/main/imageBT/UP4.png)
+
 DELETE:
 
 ![](https://github.com/shahad1987/My-Trip-/blob/main/imageBT/BTD1.png)
 ![](https://github.com/shahad1987/My-Trip-/blob/main/imageBT/BTD2.png)
+
 Must select a trip to delete or update:
 
-https://github.com/shahad1987/My-Trip-/blob/main/imageBT/CH.png
+![](https://github.com/shahad1987/My-Trip-/blob/main/imageBT/CH.png)
