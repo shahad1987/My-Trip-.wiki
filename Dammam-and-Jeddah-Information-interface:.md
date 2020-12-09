@@ -6,3 +6,8 @@ After choosing Dammam, this interface will appear consisting of six components. 
 Or choosing Jeddah, this interface will appear consisting of six components. The information must be filled in and selected. After that, the button will be pressed and all fields will be verified. In addition to confirming the order, then moving to the home interface and storing the information in the database.
 
 ![](https://github.com/shahad1987/My-Trip-/blob/main/wiki_images/jeddah.png)
+
+It will appear JOption interface if you do not fill in all the information
+![](https://github.com/shahad1987/My-Trip-/blob/main/wiki_images/verifictionD.png)
+
+![](https://github.com/shahad1987/My-Trip-/blob/main/wiki_images/verifictionJ.png)
